@@ -1,0 +1,58 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/game_over.gd" id="script"]
+[node name="GameOver" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("script")
+[node name="Title" type="Label" parent="."]
+offset_left = 255.0
+offset_top = 78
+offset_right = 705.0
+offset_bottom = 139
+theme_override_colors/font_color = Color(1, 0.95, 0.83, 1)
+theme_override_colors/font_shadow_color = Color(0.12,0.08,0.1,0.95)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 42
+text = "Sala l’atay!"
+horizontal_alignment = 1
+[node name="Result" type="Label" parent="."]
+offset_left = 265.0
+offset_top = 239
+offset_right = 695.0
+offset_bottom = 298.0
+theme_override_colors/font_color = Color(1, 0.95, 0.83, 1)
+theme_override_colors/font_shadow_color = Color(0.12,0.08,0.1,0.95)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 24
+text = ""
+horizontal_alignment = 1
+[node name="Again" type="Button" parent="."]
+offset_left = 355.0
+offset_top = 310.0
+offset_right = 605.0
+offset_bottom = 358.0
+theme_override_font_sizes/font_size = 20
+text = "Retry this level"
+[node name="Menu" type="Button" parent="."]
+offset_left = 355.0
+offset_top = 370.0
+offset_right = 605.0
+offset_bottom = 418.0
+theme_override_font_sizes/font_size = 20
+text = "Main menu"
+[node name="Glass" type="Sprite2D" parent="."]
+position = Vector2(480,192)
+texture_filter = 2
+[node name="Encourage" type="Label" parent="."]
+offset_left = 250
+offset_right = 710
+offset_top = 431
+horizontal_alignment = 1
+theme_override_colors/font_color = Color(1,0.83,0.6,1)
+theme_override_font_sizes/font_size = 17
+text = "Ma 3lich, n3awdoha!"
+

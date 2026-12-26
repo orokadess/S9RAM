@@ -1,0 +1,162 @@
+[gd_scene format=3 uid="uid://c37oksvn2fqs4"]
+
+[ext_resource type="Texture2D" uid="uid://ce6abs4prncv1" path="res://assets/player/idle/idle_01.png" id="f1"]
+[ext_resource type="Texture2D" uid="uid://d0sckk4q0d62m" path="res://assets/player/idle/idle_02.png" id="f2"]
+[ext_resource type="Texture2D" uid="uid://s4ie12qq5efl" path="res://assets/player/idle/idle_03.png" id="f3"]
+[ext_resource type="Texture2D" uid="uid://desvbi10a6bt5" path="res://assets/player/idle/idle_04.png" id="f4"]
+[ext_resource type="Texture2D" uid="uid://b20pc4cfrbxm8" path="res://assets/player/drink_atay/drink_atay_01.png" id="f10"]
+[ext_resource type="Texture2D" uid="uid://chtdhlmjugp17" path="res://assets/player/drink_atay/drink_atay_02.png" id="f11"]
+[ext_resource type="Texture2D" uid="uid://b0um7cti0u3iq" path="res://assets/player/drink_atay/drink_atay_03.png" id="f12"]
+[ext_resource type="Texture2D" uid="uid://cwprpi72esf13" path="res://assets/player/drink_atay/drink_atay_04.png" id="f13"]
+[ext_resource type="Texture2D" uid="uid://cg8r1efmafi31" path="res://assets/player/drink_atay/drink_atay_05.png" id="f14"]
+[ext_resource type="Texture2D" uid="uid://bp0r411jbd0ho" path="res://assets/player/left/left_01.png" id="f15"]
+[ext_resource type="Texture2D" uid="uid://clhx2f7xqj0kh" path="res://assets/player/left/left_02.png" id="f16"]
+[ext_resource type="Texture2D" uid="uid://c5da5q5myfjpw" path="res://assets/player/left/left_03.png" id="f17"]
+[ext_resource type="Texture2D" uid="uid://75rv141fknig" path="res://assets/player/left/left_04.png" id="f18"]
+[ext_resource type="Texture2D" uid="uid://da2gnu0fasgf8" path="res://assets/player/right/right_01.png" id="f19"]
+[ext_resource type="Texture2D" uid="uid://uvr1wa3twl8f" path="res://assets/player/right/right_02.png" id="f20"]
+[ext_resource type="Texture2D" uid="uid://crxbdlir0ln31" path="res://assets/player/right/right_03.png" id="f21"]
+[ext_resource type="Texture2D" uid="uid://bnm5xq41lhxpx" path="res://assets/player/right/right_04.png" id="f22"]
+[ext_resource type="Texture2D" uid="uid://djymc0lyohqct" path="res://assets/player/jump/jump_02.png" id="f24"]
+[ext_resource type="Script" uid="uid://cofet1jtibw5r" path="res://scripts/player.gd" id="player"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_au2gf"]
+load_path = "res://.godot/imported/count_money_01.png-9d171eac2f61be3cd94c3d96376c98ae.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_1a81t"]
+load_path = "res://.godot/imported/count_money_02.png-f1a6834e5392d2d40f9119fbbef17162.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pqn81"]
+load_path = "res://.godot/imported/count_money_03.png-2e22a61c02994e1341b149ad83632d67.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_84vta"]
+load_path = "res://.godot/imported/count_money_04.png-db5fccebf5e6a9840871ce65b3603147.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_opndb"]
+load_path = "res://.godot/imported/count_money_05.png-92ebbeda4eebfafd9ab263ee1232adaf.ctex"
+
+[sub_resource type="SpriteFrames" id="frames"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_au2gf")
+}, {
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_1a81t")
+}, {
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_pqn81")
+}, {
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_84vta")
+}, {
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_opndb")
+}],
+"loop": 1,
+"name": &"count_money",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("f10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f14")
+}],
+"loop": 1,
+"name": &"drink_atay",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("f1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f4")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("f24")
+}],
+"loop": 0,
+"name": &"jump",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("f15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f18")
+}],
+"loop": 1,
+"name": &"left",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("f19")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f22")
+}],
+"loop": 1,
+"name": &"right",
+"speed": 9.0
+}]
+
+[sub_resource type="RectangleShape2D" id="body"]
+size = Vector2(27, 48)
+
+[node name="Player" type="CharacterBody2D" unique_id=1151727798 groups=["player"]]
+script = ExtResource("player")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=106584643]
+position = Vector2(0, -7)
+scale = Vector2(1.3, 1.3)
+sprite_frames = SubResource("frames")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=339524682]
+position = Vector2(0, 5)
+shape = SubResource("body")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=346697462]
+limit_left = 0
+limit_top = 0
+limit_bottom = 540
+position_smoothing_enabled = true
+position_smoothing_speed = 7.0

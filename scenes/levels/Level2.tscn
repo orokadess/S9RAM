@@ -1,0 +1,1846 @@
+[gd_scene load_steps=99 format=3]
+[ext_resource type="Script" path="res://scripts/level.gd" id="level"]
+[ext_resource type="PackedScene" path="res://scenes/objects/Player.tscn" id="player"]
+[ext_resource type="PackedScene" path="res://scenes/objects/Coin.tscn" id="coin"]
+[ext_resource type="Texture2D" path="res://assets/skies/sunset.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/skies/clouds_4.png" id="clouds"]
+[ext_resource type="Texture2D" path="res://assets/platforms/woven2.png" id="tile"]
+[ext_resource type="Script" path="res://scripts/moving_platform.gd" id="moving"]
+[ext_resource type="Texture2D" path="res://assets/platforms/pise_2.png" id="pillar"]
+[ext_resource type="Texture2D" path="res://assets/decor/tea_full.png" id="tea"]
+[ext_resource type="Texture2D" path="res://assets/decor/moroccan_flag.png" id="flag"]
+[ext_resource type="Texture2D" path="res://assets/decor/spikes.png" id="spike"]
+[ext_resource type="Texture2D" path="res://assets/atlas/far.png" id="atlas_far"]
+[ext_resource type="Texture2D" path="res://assets/atlas/near.png" id="atlas_near"]
+[ext_resource type="Script" path="res://scripts/animal_hazard.gd" id="animal_script"]
+[ext_resource type="Texture2D" path="res://assets/decor/market_crate.png" id="crate"]
+[ext_resource type="PackedScene" path="res://scenes/objects/SavingsPouch.tscn" id="pouch"]
+[ext_resource type="Texture2D" path="res://assets/skies/moonrise.png" id="moon"]
+[ext_resource type="Texture2D" path="res://assets/decor/bab.png" id="bab"]
+[ext_resource type="Texture2D" path="res://assets/decor/night_lantern.png" id="lamp"]
+[ext_resource type="Script" path="res://scripts/dusk.gd" id="dusk"]
+[ext_resource type="PackedScene" path="res://scenes/objects/GiftBox.tscn" id="gift"]
+[ext_resource type="Script" path="res://scripts/neighbour.gd" id="wave"]
+[ext_resource type="Texture2D" path="res://assets/decor/villagers.png" id="npc0"]
+[ext_resource type="Shader" path="res://scripts/pixel_cutout.gdshader" id="cutout"]
+[sub_resource type="ShaderMaterial" id="villager_material"]
+shader = ExtResource("cutout")
+[sub_resource type="RectangleShape2D" id="trigger"]
+size = Vector2(48, 80)
+
+[sub_resource type="RectangleShape2D" id="spike_shape"]
+size = Vector2(24, 17)
+[sub_resource type="RectangleShape2D" id="donkey_shape"]
+size = Vector2(36, 33)
+[sub_resource type="RectangleShape2D" id="aicha_shape"]
+size = Vector2(26, 38)
+[sub_resource type="StyleBoxFlat" id="progress_bg"]
+bg_color = Color(0.25, 0.05, 0.08, 1)
+[sub_resource type="StyleBoxFlat" id="progress_fill"]
+bg_color = Color(0.95, 0.73, 0.37, 1)
+[sub_resource type="RectangleShape2D" id="crate_shape"]
+size = Vector2(40,40)
+[sub_resource type="RectangleShape2D" id="ground0"]
+size = Vector2(420,24)
+[sub_resource type="RectangleShape2D" id="foundation0"]
+size = Vector2(420,141)
+[sub_resource type="RectangleShape2D" id="ground1"]
+size = Vector2(391,24)
+[sub_resource type="RectangleShape2D" id="foundation1"]
+size = Vector2(391,141)
+[sub_resource type="RectangleShape2D" id="ground2"]
+size = Vector2(307,24)
+[sub_resource type="RectangleShape2D" id="foundation2"]
+size = Vector2(307,141)
+[sub_resource type="RectangleShape2D" id="ground3"]
+size = Vector2(307,24)
+[sub_resource type="RectangleShape2D" id="foundation3"]
+size = Vector2(307,171)
+[sub_resource type="RectangleShape2D" id="ground4"]
+size = Vector2(393,24)
+[sub_resource type="RectangleShape2D" id="foundation4"]
+size = Vector2(393,201)
+[sub_resource type="RectangleShape2D" id="bonus0"]
+size = Vector2(108,12)
+[sub_resource type="RectangleShape2D" id="ground5"]
+size = Vector2(316,24)
+[sub_resource type="RectangleShape2D" id="foundation5"]
+size = Vector2(316,141)
+[sub_resource type="RectangleShape2D" id="ground6"]
+size = Vector2(90,24)
+[sub_resource type="RectangleShape2D" id="ground7"]
+size = Vector2(378,24)
+[sub_resource type="RectangleShape2D" id="foundation7"]
+size = Vector2(378,171)
+[sub_resource type="RectangleShape2D" id="ground8"]
+size = Vector2(324,24)
+[sub_resource type="RectangleShape2D" id="foundation8"]
+size = Vector2(324,141)
+[sub_resource type="RectangleShape2D" id="ground9"]
+size = Vector2(430,24)
+[sub_resource type="RectangleShape2D" id="foundation9"]
+size = Vector2(430,141)
+[sub_resource type="RectangleShape2D" id="ground10"]
+size = Vector2(324,24)
+[sub_resource type="RectangleShape2D" id="foundation10"]
+size = Vector2(324,141)
+[sub_resource type="RectangleShape2D" id="bonus1"]
+size = Vector2(108,12)
+[sub_resource type="RectangleShape2D" id="ground11"]
+size = Vector2(388,24)
+[sub_resource type="RectangleShape2D" id="foundation11"]
+size = Vector2(388,171)
+[sub_resource type="RectangleShape2D" id="ground12"]
+size = Vector2(300,24)
+[sub_resource type="RectangleShape2D" id="foundation12"]
+size = Vector2(300,201)
+[sub_resource type="RectangleShape2D" id="ground13"]
+size = Vector2(90,24)
+[sub_resource type="RectangleShape2D" id="ground14"]
+size = Vector2(339,24)
+[sub_resource type="RectangleShape2D" id="foundation14"]
+size = Vector2(339,141)
+[sub_resource type="RectangleShape2D" id="ground15"]
+size = Vector2(322,24)
+[sub_resource type="RectangleShape2D" id="foundation15"]
+size = Vector2(322,171)
+[sub_resource type="RectangleShape2D" id="ground16"]
+size = Vector2(315,24)
+[sub_resource type="RectangleShape2D" id="foundation16"]
+size = Vector2(315,141)
+[sub_resource type="RectangleShape2D" id="bonus2"]
+size = Vector2(108,12)
+[sub_resource type="RectangleShape2D" id="ground17"]
+size = Vector2(365,24)
+[sub_resource type="RectangleShape2D" id="foundation17"]
+size = Vector2(365,141)
+[sub_resource type="RectangleShape2D" id="ground18"]
+size = Vector2(315,24)
+[sub_resource type="RectangleShape2D" id="foundation18"]
+size = Vector2(315,141)
+[sub_resource type="RectangleShape2D" id="ground19"]
+size = Vector2(399,24)
+[sub_resource type="RectangleShape2D" id="foundation19"]
+size = Vector2(399,141)
+[sub_resource type="RectangleShape2D" id="ground20"]
+size = Vector2(90,24)
+[sub_resource type="RectangleShape2D" id="ground21"]
+size = Vector2(379,24)
+[sub_resource type="RectangleShape2D" id="foundation21"]
+size = Vector2(379,141)
+[sub_resource type="RectangleShape2D" id="ground22"]
+size = Vector2(374,24)
+[sub_resource type="RectangleShape2D" id="foundation22"]
+size = Vector2(374,141)
+[sub_resource type="RectangleShape2D" id="bonus3"]
+size = Vector2(108,12)
+[sub_resource type="RectangleShape2D" id="ground23"]
+size = Vector2(380,24)
+[sub_resource type="RectangleShape2D" id="foundation23"]
+size = Vector2(380,171)
+[sub_resource type="RectangleShape2D" id="ground24"]
+size = Vector2(352,24)
+[sub_resource type="RectangleShape2D" id="foundation24"]
+size = Vector2(352,141)
+[sub_resource type="RectangleShape2D" id="ground25"]
+size = Vector2(345,24)
+[sub_resource type="RectangleShape2D" id="foundation25"]
+size = Vector2(345,141)
+[sub_resource type="RectangleShape2D" id="ground26"]
+size = Vector2(333,24)
+[sub_resource type="RectangleShape2D" id="foundation26"]
+size = Vector2(333,141)
+[sub_resource type="RectangleShape2D" id="ground27"]
+size = Vector2(90,24)
+[sub_resource type="RectangleShape2D" id="ground28"]
+size = Vector2(400,24)
+[sub_resource type="RectangleShape2D" id="foundation28"]
+size = Vector2(400,141)
+[sub_resource type="RectangleShape2D" id="ground29"]
+size = Vector2(408,24)
+[sub_resource type="RectangleShape2D" id="foundation29"]
+size = Vector2(408,201)
+[sub_resource type="RectangleShape2D" id="ground30"]
+size = Vector2(360,24)
+[sub_resource type="RectangleShape2D" id="foundation30"]
+size = Vector2(360,141)
+[sub_resource type="RectangleShape2D" id="ground31"]
+size = Vector2(328,24)
+[sub_resource type="RectangleShape2D" id="foundation31"]
+size = Vector2(328,141)
+[sub_resource type="RectangleShape2D" id="ground32"]
+size = Vector2(430,24)
+[sub_resource type="RectangleShape2D" id="foundation32"]
+size = Vector2(430,141)
+[node name="Level2" type="Node2D"]
+script = ExtResource("level")
+level_number = 2
+time_of_day = "12:00"
+next_scene = "res://scenes/levels/Level3.tscn"
+world_width = 13202
+[node name="Background" type="CanvasLayer" parent="."]
+layer = -10
+[node name="Art" type="Sprite2D" parent="Background"]
+texture_filter = 1
+texture = ExtResource("bg")
+centered = false
+scale = Vector2(0.8, 0.8)
+position = Vector2(0, 0)
+modulate = Color(1,0.88,0.86,1)
+[node name="Night" type="Sprite2D" parent="Background"]
+centered = false
+texture_filter = 1
+texture = ExtResource("moon")
+script = ExtResource("dusk")
+modulate = Color(1,1,1,0.25)
+[node name="Clouds" type="Sprite2D" parent="Background"]
+modulate = Color(1, 0.9, 0.94, 0.20)
+texture_filter = 1
+texture = ExtResource("clouds")
+centered = false
+scale = Vector2(0.5, 0.5)
+[node name="CloudsNext" type="Sprite2D" parent="Background"]
+modulate = Color(1, 0.9, 0.94, 0.20)
+texture_filter = 1
+texture = ExtResource("clouds")
+centered = false
+scale = Vector2(0.5, 0.5)
+position = Vector2(960, 0)
+[node name="AtlasFar" type="Sprite2D" parent="Background"]
+modulate = Color(0.98,0.79,0.79,1)
+texture_filter = 1
+texture = ExtResource("atlas_far")
+centered = false
+[node name="AtlasNear" type="Sprite2D" parent="Background"]
+modulate = Color(0.98,0.80,0.74,1)
+texture_filter = 1
+texture = ExtResource("atlas_near")
+centered = false
+[node name="Platforms" type="Node2D" parent="."]
+[node name="Platform00" type="StaticBody2D" parent="Platforms"]
+position = Vector2(210.0, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform00"]
+shape = SubResource("ground0")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform00"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 420, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform00"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation0")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform00"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,420,141)
+[node name="Platform01" type="StaticBody2D" parent="Platforms"]
+position = Vector2(706.5, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform01"]
+shape = SubResource("ground1")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform01"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 391, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform01"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation1")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform01"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,391,141)
+[node name="Platform02" type="StaticBody2D" parent="Platforms"]
+position = Vector2(1135.5, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform02"]
+shape = SubResource("ground2")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform02"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 307, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform02"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation2")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform02"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,307,141)
+[node name="Platform03" type="StaticBody2D" parent="Platforms"]
+position = Vector2(1527.5, 437)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform03"]
+shape = SubResource("ground3")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform03"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 307, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform03"]
+position = Vector2(0,97.5)
+shape = SubResource("foundation3")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform03"]
+position = Vector2(0,97.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,307,171)
+[node name="Platform04" type="StaticBody2D" parent="Platforms"]
+position = Vector2(1877.5, 407)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform04"]
+shape = SubResource("ground4")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform04"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 393, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform04"]
+position = Vector2(0,112.5)
+shape = SubResource("foundation4")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform04"]
+position = Vector2(0,112.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,393,201)
+[node name="Platform05" type="StaticBody2D" parent="Platforms"]
+position = Vector2(2318.0, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform05"]
+shape = SubResource("ground5")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform05"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 316, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform05"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation5")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform05"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,316,141)
+[node name="Platform06" type="AnimatableBody2D" parent="Platforms"]
+position = Vector2(2594.0, 432)
+script = ExtResource("moving")
+travel = Vector2(18, 0)
+cycle_seconds = 3.40
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform06"]
+shape = SubResource("ground6")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform06"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 90, 24)
+[node name="Platform07" type="StaticBody2D" parent="Platforms"]
+position = Vector2(2901.0, 437)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform07"]
+shape = SubResource("ground7")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform07"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 378, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform07"]
+position = Vector2(0,97.5)
+shape = SubResource("foundation7")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform07"]
+position = Vector2(0,97.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,378,171)
+[node name="Platform08" type="StaticBody2D" parent="Platforms"]
+position = Vector2(3343.0, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform08"]
+shape = SubResource("ground8")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform08"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 324, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform08"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation8")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform08"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,324,141)
+[node name="Platform09" type="StaticBody2D" parent="Platforms"]
+position = Vector2(3797.0, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform09"]
+shape = SubResource("ground9")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform09"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 430, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform09"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation9")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform09"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,430,141)
+[node name="Platform10" type="StaticBody2D" parent="Platforms"]
+position = Vector2(4255.0, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform10"]
+shape = SubResource("ground10")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform10"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 324, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform10"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation10")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform10"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,324,141)
+[node name="Platform11" type="StaticBody2D" parent="Platforms"]
+position = Vector2(4703.0, 437)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform11"]
+shape = SubResource("ground11")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform11"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 388, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform11"]
+position = Vector2(0,97.5)
+shape = SubResource("foundation11")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform11"]
+position = Vector2(0,97.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,388,171)
+[node name="Platform12" type="StaticBody2D" parent="Platforms"]
+position = Vector2(5047.0, 407)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform12"]
+shape = SubResource("ground12")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform12"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 300, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform12"]
+position = Vector2(0,112.5)
+shape = SubResource("foundation12")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform12"]
+position = Vector2(0,112.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,300,201)
+[node name="Platform13" type="AnimatableBody2D" parent="Platforms"]
+position = Vector2(5315.0, 414)
+script = ExtResource("moving")
+travel = Vector2(0, 83)
+cycle_seconds = 5.40
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform13"]
+shape = SubResource("ground13")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform13"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 90, 24)
+[node name="Platform14" type="StaticBody2D" parent="Platforms"]
+position = Vector2(5602.5, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform14"]
+shape = SubResource("ground14")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform14"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 339, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform14"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation14")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform14"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,339,141)
+[node name="Platform15" type="StaticBody2D" parent="Platforms"]
+position = Vector2(6031.0, 437)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform15"]
+shape = SubResource("ground15")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform15"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 322, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform15"]
+position = Vector2(0,97.5)
+shape = SubResource("foundation15")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform15"]
+position = Vector2(0,97.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,322,171)
+[node name="Platform16" type="StaticBody2D" parent="Platforms"]
+position = Vector2(6433.5, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform16"]
+shape = SubResource("ground16")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform16"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 315, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform16"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation16")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform16"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,315,141)
+[node name="Platform17" type="StaticBody2D" parent="Platforms"]
+position = Vector2(6869.5, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform17"]
+shape = SubResource("ground17")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform17"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 365, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform17"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation17")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform17"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,365,141)
+[node name="Platform18" type="StaticBody2D" parent="Platforms"]
+position = Vector2(7307.5, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform18"]
+shape = SubResource("ground18")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform18"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 315, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform18"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation18")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform18"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,315,141)
+[node name="Platform19" type="StaticBody2D" parent="Platforms"]
+position = Vector2(7742.5, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform19"]
+shape = SubResource("ground19")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform19"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 399, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform19"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation19")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform19"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,399,141)
+[node name="Platform20" type="AnimatableBody2D" parent="Platforms"]
+position = Vector2(8060.0, 462)
+script = ExtResource("moving")
+travel = Vector2(18, 0)
+cycle_seconds = 3.40
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform20"]
+shape = SubResource("ground20")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform20"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 90, 24)
+[node name="Platform21" type="StaticBody2D" parent="Platforms"]
+position = Vector2(8367.5, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform21"]
+shape = SubResource("ground21")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform21"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 379, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform21"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation21")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform21"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,379,141)
+[node name="Platform22" type="StaticBody2D" parent="Platforms"]
+position = Vector2(8829.0, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform22"]
+shape = SubResource("ground22")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform22"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 374, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform22"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation22")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform22"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,374,141)
+[node name="Platform23" type="StaticBody2D" parent="Platforms"]
+position = Vector2(9285.0, 437)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform23"]
+shape = SubResource("ground23")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform23"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 380, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform23"]
+position = Vector2(0,97.5)
+shape = SubResource("foundation23")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform23"]
+position = Vector2(0,97.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,380,171)
+[node name="Platform24" type="StaticBody2D" parent="Platforms"]
+position = Vector2(9738.0, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform24"]
+shape = SubResource("ground24")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform24"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 352, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform24"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation24")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform24"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,352,141)
+[node name="Platform25" type="StaticBody2D" parent="Platforms"]
+position = Vector2(10178.5, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform25"]
+shape = SubResource("ground25")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform25"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 345, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform25"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation25")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform25"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,345,141)
+[node name="Platform26" type="StaticBody2D" parent="Platforms"]
+position = Vector2(10608.5, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform26"]
+shape = SubResource("ground26")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform26"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 333, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform26"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation26")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform26"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,333,141)
+[node name="Platform27" type="AnimatableBody2D" parent="Platforms"]
+position = Vector2(10893.0, 414)
+script = ExtResource("moving")
+travel = Vector2(0, 83)
+cycle_seconds = 5.40
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform27"]
+shape = SubResource("ground27")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform27"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 90, 24)
+[node name="Platform28" type="StaticBody2D" parent="Platforms"]
+position = Vector2(11211.0, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform28"]
+shape = SubResource("ground28")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform28"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 400, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform28"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation28")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform28"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,400,141)
+[node name="Platform29" type="StaticBody2D" parent="Platforms"]
+position = Vector2(11615.0, 407)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform29"]
+shape = SubResource("ground29")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform29"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 408, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform29"]
+position = Vector2(0,112.5)
+shape = SubResource("foundation29")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform29"]
+position = Vector2(0,112.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,408,201)
+[node name="Platform30" type="StaticBody2D" parent="Platforms"]
+position = Vector2(12079.0, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform30"]
+shape = SubResource("ground30")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform30"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 360, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform30"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation30")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform30"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,360,141)
+[node name="Platform31" type="StaticBody2D" parent="Platforms"]
+position = Vector2(12514.0, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform31"]
+shape = SubResource("ground31")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform31"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 328, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform31"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation31")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform31"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,328,141)
+[node name="Platform32" type="StaticBody2D" parent="Platforms"]
+position = Vector2(12987.0, 467)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform32"]
+shape = SubResource("ground32")
+[node name="Art" type="Sprite2D" parent="Platforms/Platform32"]
+texture_repeat = 2
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 430, 24)
+[node name="PillarCollision" type="CollisionShape2D" parent="Platforms/Platform32"]
+position = Vector2(0,82.5)
+shape = SubResource("foundation32")
+[node name="PillarArt" type="Sprite2D" parent="Platforms/Platform32"]
+position = Vector2(0,82.5)
+texture_repeat = 2
+texture = ExtResource("pillar")
+region_enabled = true
+region_rect = Rect2(0,0,430,141)
+[node name="BonusPlatforms" type="Node2D" parent="."]
+[node name="Bonus00" type="StaticBody2D" parent="BonusPlatforms"]
+position = Vector2(1877.5,329)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BonusPlatforms/Bonus00"]
+shape = SubResource("bonus0")
+position = Vector2(0,-6)
+[node name="Art" type="Sprite2D" parent="BonusPlatforms/Bonus00"]
+texture = ExtResource("tile")
+texture_repeat = 2
+region_enabled = true
+region_rect = Rect2(0,0,108,24)
+position = Vector2(0,-6)
+scale = Vector2(1,0.5)
+[node name="Bonus01" type="StaticBody2D" parent="BonusPlatforms"]
+position = Vector2(4255.0,389)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BonusPlatforms/Bonus01"]
+shape = SubResource("bonus1")
+position = Vector2(0,-6)
+[node name="Art" type="Sprite2D" parent="BonusPlatforms/Bonus01"]
+texture = ExtResource("tile")
+texture_repeat = 2
+region_enabled = true
+region_rect = Rect2(0,0,108,24)
+position = Vector2(0,-6)
+scale = Vector2(1,0.5)
+[node name="Bonus02" type="StaticBody2D" parent="BonusPlatforms"]
+position = Vector2(6433.5,389)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BonusPlatforms/Bonus02"]
+shape = SubResource("bonus2")
+position = Vector2(0,-6)
+[node name="Art" type="Sprite2D" parent="BonusPlatforms/Bonus02"]
+texture = ExtResource("tile")
+texture_repeat = 2
+region_enabled = true
+region_rect = Rect2(0,0,108,24)
+position = Vector2(0,-6)
+scale = Vector2(1,0.5)
+[node name="Bonus03" type="StaticBody2D" parent="BonusPlatforms"]
+position = Vector2(8829.0,389)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BonusPlatforms/Bonus03"]
+shape = SubResource("bonus3")
+position = Vector2(0,-6)
+[node name="Art" type="Sprite2D" parent="BonusPlatforms/Bonus03"]
+texture = ExtResource("tile")
+texture_repeat = 2
+region_enabled = true
+region_rect = Rect2(0,0,108,24)
+position = Vector2(0,-6)
+scale = Vector2(1,0.5)
+[node name="Coins" type="Node2D" parent="."]
+[node name="Coin000" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(60.0, 408.0)
+value = 2
+[node name="Coin001" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(120.0, 408.0)
+value = 1
+[node name="Coin002" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(180.0, 408.0)
+value = 5
+[node name="Coin003" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(240.0, 408.0)
+value = 1
+[node name="Coin004" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(300.0, 408.0)
+value = 2
+[node name="Coin005" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(360.0, 408.0)
+value = 1
+[node name="Coin006" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(566.9, 408.0)
+value = 1
+[node name="Coin007" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(622.7, 408.0)
+value = 5
+[node name="Coin008" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(678.6, 357.0)
+value = 2
+[node name="Coin009" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(734.4, 357.0)
+value = 5
+[node name="Coin010" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(790.3, 408.0)
+value = 1
+[node name="Coin011" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(846.1, 408.0)
+value = 5
+[node name="Coin012" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1043.4, 408.0)
+value = 5
+[node name="Coin013" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1104.8, 357.0)
+value = 2
+[node name="Coin014" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1166.2, 357.0)
+value = 5
+[node name="Coin015" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1227.6, 408.0)
+value = 1
+[node name="Coin016" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1435.4, 378.0)
+value = 1
+[node name="Coin017" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1496.8, 327.0)
+value = 5
+[node name="Coin018" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1558.2, 327.0)
+value = 1
+[node name="Coin019" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1619.6, 378.0)
+value = 5
+[node name="Coin020" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1331.5, 330.0)
+value = 2
+[node name="Coin021" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1877.5, 281.0)
+value = 5
+[node name="Coin022" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1877.5, 242.0)
+value = 5
+[node name="Coin023" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1737.1, 348.0)
+value = 2
+[node name="Coin024" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1793.3, 348.0)
+value = 1
+[node name="Coin025" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1849.4, 348.0)
+value = 5
+[node name="Coin026" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1905.6, 348.0)
+value = 1
+[node name="Coin027" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(1961.7, 348.0)
+value = 2
+[node name="Coin028" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(2017.9, 348.0)
+value = 1
+[node name="Coin029" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(2223.2, 408.0)
+value = 1
+[node name="Coin030" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(2286.4, 408.0)
+value = 5
+[node name="Coin031" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(2349.6, 408.0)
+value = 1
+[node name="Coin032" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(2412.8, 408.0)
+value = 2
+[node name="Coin033" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(2594.0, 371.0)
+value = 2
+[node name="Coin034" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(2766.0, 378.0)
+value = 5
+[node name="Coin035" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(2820.0, 378.0)
+value = 1
+[node name="Coin036" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(2874.0, 327.0)
+value = 1
+[node name="Coin037" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(2928.0, 327.0)
+value = 2
+[node name="Coin038" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(2982.0, 378.0)
+value = 5
+[node name="Coin039" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(3036.0, 378.0)
+value = 1
+[node name="Coin040" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(2675.5, 330.0)
+value = 2
+[node name="Coin041" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(3235.0, 408.0)
+value = 1
+[node name="Coin042" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(3289.0, 357.0)
+value = 1
+[node name="Coin043" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(3343.0, 357.0)
+value = 2
+[node name="Coin044" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(3397.0, 357.0)
+value = 5
+[node name="Coin045" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(3451.0, 408.0)
+value = 1
+[node name="Coin046" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(3635.8, 408.0)
+value = 2
+[node name="Coin047" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(3689.5, 408.0)
+value = 1
+[node name="Coin048" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(3743.2, 357.0)
+value = 5
+[node name="Coin049" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(3797.0, 357.0)
+value = 1
+[node name="Coin050" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(3850.8, 357.0)
+value = 2
+[node name="Coin051" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(3904.5, 408.0)
+value = 1
+[node name="Coin052" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(3958.2, 408.0)
+value = 5
+[node name="Coin053" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4255.0, 341.0)
+value = 5
+[node name="Coin054" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4255.0, 302.0)
+value = 5
+[node name="Coin055" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4147.0, 408.0)
+value = 1
+[node name="Coin056" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4201.0, 408.0)
+value = 5
+[node name="Coin057" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4255.0, 408.0)
+value = 1
+[node name="Coin058" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4309.0, 408.0)
+value = 2
+[node name="Coin059" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4363.0, 408.0)
+value = 1
+[node name="Coin060" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4052.5, 360.0)
+value = 2
+[node name="Coin061" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4564.4, 378.0)
+value = 5
+[node name="Coin062" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4619.9, 378.0)
+value = 1
+[node name="Coin063" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4675.3, 378.0)
+value = 2
+[node name="Coin064" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4730.7, 378.0)
+value = 1
+[node name="Coin065" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4786.1, 378.0)
+value = 5
+[node name="Coin066" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4841.6, 378.0)
+value = 1
+[node name="Coin067" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(4957.0, 348.0)
+value = 1
+[node name="Coin068" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(5017.0, 297.0)
+value = 2
+[node name="Coin069" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(5077.0, 297.0)
+value = 5
+[node name="Coin070" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(5137.0, 348.0)
+value = 5
+[node name="Coin071" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(5315.0, 341.0)
+value = 2
+[node name="Coin072" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(5489.5, 408.0)
+value = 2
+[node name="Coin073" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(5546.0, 408.0)
+value = 1
+[node name="Coin074" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(5602.5, 408.0)
+value = 5
+[node name="Coin075" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(5659.0, 408.0)
+value = 1
+[node name="Coin076" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(5715.5, 408.0)
+value = 2
+[node name="Coin077" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(5396.5, 360.0)
+value = 2
+[node name="Coin078" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(5923.7, 378.0)
+value = 1
+[node name="Coin079" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(5977.3, 327.0)
+value = 1
+[node name="Coin080" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6031.0, 327.0)
+value = 2
+[node name="Coin081" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6084.7, 327.0)
+value = 5
+[node name="Coin082" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6138.3, 378.0)
+value = 1
+[node name="Coin083" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6433.5, 341.0)
+value = 5
+[node name="Coin084" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6433.5, 302.0)
+value = 5
+[node name="Coin085" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6339.0, 408.0)
+value = 5
+[node name="Coin086" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6402.0, 408.0)
+value = 1
+[node name="Coin087" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6465.0, 408.0)
+value = 2
+[node name="Coin088" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6528.0, 408.0)
+value = 1
+[node name="Coin089" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6747.8, 408.0)
+value = 1
+[node name="Coin090" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6808.7, 408.0)
+value = 2
+[node name="Coin091" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6869.5, 408.0)
+value = 1
+[node name="Coin092" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6930.3, 408.0)
+value = 5
+[node name="Coin093" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6991.2, 408.0)
+value = 1
+[node name="Coin094" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(6639.0, 360.0)
+value = 2
+[node name="Coin095" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(7213.0, 408.0)
+value = 2
+[node name="Coin096" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(7276.0, 357.0)
+value = 1
+[node name="Coin097" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(7339.0, 357.0)
+value = 2
+[node name="Coin098" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(7402.0, 408.0)
+value = 1
+[node name="Coin099" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(7600.0, 408.0)
+value = 1
+[node name="Coin100" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(7657.0, 408.0)
+value = 5
+[node name="Coin101" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(7714.0, 357.0)
+value = 5
+[node name="Coin102" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(7771.0, 357.0)
+value = 1
+[node name="Coin103" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(7828.0, 408.0)
+value = 1
+[node name="Coin104" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(7885.0, 408.0)
+value = 5
+[node name="Coin105" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8060.0, 401.0)
+value = 2
+[node name="Coin106" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8232.1, 408.0)
+value = 5
+[node name="Coin107" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8286.3, 408.0)
+value = 1
+[node name="Coin108" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8340.4, 408.0)
+value = 2
+[node name="Coin109" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8394.6, 408.0)
+value = 1
+[node name="Coin110" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8448.7, 408.0)
+value = 5
+[node name="Coin111" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8502.9, 408.0)
+value = 1
+[node name="Coin112" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8141.5, 360.0)
+value = 2
+[node name="Coin113" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8829.0, 341.0)
+value = 5
+[node name="Coin114" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8829.0, 302.0)
+value = 5
+[node name="Coin115" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8695.4, 408.0)
+value = 1
+[node name="Coin116" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8748.9, 408.0)
+value = 2
+[node name="Coin117" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8802.3, 408.0)
+value = 1
+[node name="Coin118" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8855.7, 408.0)
+value = 5
+[node name="Coin119" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8909.1, 408.0)
+value = 1
+[node name="Coin120" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(8962.6, 408.0)
+value = 2
+[node name="Coin121" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(9149.3, 378.0)
+value = 2
+[node name="Coin122" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(9203.6, 378.0)
+value = 1
+[node name="Coin123" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(9257.9, 378.0)
+value = 5
+[node name="Coin124" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(9312.1, 378.0)
+value = 1
+[node name="Coin125" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(9366.4, 378.0)
+value = 2
+[node name="Coin126" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(9420.7, 378.0)
+value = 1
+[node name="Coin127" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(9620.7, 408.0)
+value = 1
+[node name="Coin128" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(9679.3, 357.0)
+value = 5
+[node name="Coin129" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(9738.0, 357.0)
+value = 1
+[node name="Coin130" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(9796.7, 357.0)
+value = 2
+[node name="Coin131" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(9855.3, 408.0)
+value = 1
+[node name="Coin132" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(9518.5, 360.0)
+value = 2
+[node name="Coin133" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(10063.5, 408.0)
+value = 5
+[node name="Coin134" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(10121.0, 357.0)
+value = 1
+[node name="Coin135" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(10178.5, 357.0)
+value = 2
+[node name="Coin136" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(10236.0, 357.0)
+value = 5
+[node name="Coin137" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(10293.5, 408.0)
+value = 5
+[node name="Coin138" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(10497.5, 408.0)
+value = 1
+[node name="Coin139" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(10553.0, 357.0)
+value = 2
+[node name="Coin140" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(10608.5, 357.0)
+value = 5
+[node name="Coin141" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(10664.0, 357.0)
+value = 1
+[node name="Coin142" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(10719.5, 408.0)
+value = 1
+[node name="Coin143" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(10893.0, 401.0)
+value = 2
+[node name="Coin144" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(11068.1, 408.0)
+value = 2
+[node name="Coin145" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(11125.3, 408.0)
+value = 1
+[node name="Coin146" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(11182.4, 408.0)
+value = 5
+[node name="Coin147" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(11239.6, 408.0)
+value = 1
+[node name="Coin148" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(11296.7, 408.0)
+value = 2
+[node name="Coin149" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(11353.9, 408.0)
+value = 1
+[node name="Coin150" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(10974.5, 360.0)
+value = 2
+[node name="Coin151" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(11469.3, 348.0)
+value = 1
+[node name="Coin152" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(11527.6, 348.0)
+value = 5
+[node name="Coin153" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(11585.9, 348.0)
+value = 1
+[node name="Coin154" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(11644.1, 348.0)
+value = 2
+[node name="Coin155" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(11702.4, 348.0)
+value = 1
+[node name="Coin156" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(11760.7, 348.0)
+value = 5
+[node name="Coin157" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(11959.0, 408.0)
+value = 5
+[node name="Coin158" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12019.0, 357.0)
+value = 2
+[node name="Coin159" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12079.0, 357.0)
+value = 5
+[node name="Coin160" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12139.0, 357.0)
+value = 1
+[node name="Coin161" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12199.0, 408.0)
+value = 5
+[node name="Coin162" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12404.7, 408.0)
+value = 1
+[node name="Coin163" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12459.3, 357.0)
+value = 5
+[node name="Coin164" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12514.0, 357.0)
+value = 1
+[node name="Coin165" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12568.7, 357.0)
+value = 2
+[node name="Coin166" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12623.3, 408.0)
+value = 1
+[node name="Coin167" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12304.5, 360.0)
+value = 2
+[node name="Coin168" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12825.8, 408.0)
+value = 2
+[node name="Coin169" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12879.5, 408.0)
+value = 1
+[node name="Coin170" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12933.2, 408.0)
+value = 5
+[node name="Coin171" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(12987.0, 408.0)
+value = 1
+[node name="Coin172" parent="Coins" instance=ExtResource("coin")]
+position = Vector2(13040.8, 408.0)
+value = 2
+[node name="SavingsPouches" type="Node2D" parent="."]
+[node name="Pouch00" parent="SavingsPouches" instance=ExtResource("pouch")]
+position = Vector2(1907.5,285)
+[node name="Pouch01" parent="SavingsPouches" instance=ExtResource("pouch")]
+position = Vector2(6463.5,345)
+[node name="Checkpoint" type="Area2D" parent="."]
+position = Vector2(2225.0,415)
+collision_layer = 0
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Checkpoint"]
+shape = SubResource("trigger")
+[node name="Pole" type="ColorRect" parent="Checkpoint"]
+offset_left = -2
+offset_top = -35
+offset_right = 2
+offset_bottom = 40
+color = Color(0.29, 0.20, 0.16, 1)
+[node name="Flag" type="Sprite2D" parent="Checkpoint"]
+texture = ExtResource("flag")
+position = Vector2(24, -20)
+[node name="Lamp" type="Sprite2D" parent="Checkpoint"]
+position = Vector2(-24,5)
+texture = ExtResource("lamp")
+[node name="Saved" type="Label" parent="Checkpoint"]
+visible = false
+offset_left = -55
+offset_top = -63
+offset_right = 75
+offset_bottom = -39
+theme_override_colors/font_color = Color(0.49, 1, 0.67, 1)
+theme_override_colors/font_shadow_color = Color(0.05, 0.08, 0.1, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 16
+text = "SAVED"
+horizontal_alignment = 1
+[node name="ExtraCheckpoints" type="Node2D" parent="."]
+[node name="ExtraCheckpoint00" type="Area2D" parent="ExtraCheckpoints"]
+position = Vector2(5498.0,415)
+collision_layer = 0
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExtraCheckpoints/ExtraCheckpoint00"]
+shape = SubResource("trigger")
+[node name="Pole" type="ColorRect" parent="ExtraCheckpoints/ExtraCheckpoint00"]
+offset_left = -2
+offset_top = -35
+offset_right = 2
+offset_bottom = 40
+color = Color(0.29, 0.20, 0.16, 1)
+[node name="Flag" type="Sprite2D" parent="ExtraCheckpoints/ExtraCheckpoint00"]
+texture = ExtResource("flag")
+position = Vector2(24, -20)
+[node name="Lamp" type="Sprite2D" parent="ExtraCheckpoints/ExtraCheckpoint00"]
+position = Vector2(-24,5)
+texture = ExtResource("lamp")
+[node name="Saved" type="Label" parent="ExtraCheckpoints/ExtraCheckpoint00"]
+visible = false
+offset_left = -55
+offset_top = -63
+offset_right = 75
+offset_bottom = -39
+theme_override_colors/font_color = Color(0.49, 1, 0.67, 1)
+theme_override_colors/font_shadow_color = Color(0.05, 0.08, 0.1, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 16
+text = "SAVED"
+horizontal_alignment = 1
+[node name="ExtraCheckpoint01" type="Area2D" parent="ExtraCheckpoints"]
+position = Vector2(8243.0,415)
+collision_layer = 0
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExtraCheckpoints/ExtraCheckpoint01"]
+shape = SubResource("trigger")
+[node name="Pole" type="ColorRect" parent="ExtraCheckpoints/ExtraCheckpoint01"]
+offset_left = -2
+offset_top = -35
+offset_right = 2
+offset_bottom = 40
+color = Color(0.29, 0.20, 0.16, 1)
+[node name="Flag" type="Sprite2D" parent="ExtraCheckpoints/ExtraCheckpoint01"]
+texture = ExtResource("flag")
+position = Vector2(24, -20)
+[node name="Lamp" type="Sprite2D" parent="ExtraCheckpoints/ExtraCheckpoint01"]
+position = Vector2(-24,5)
+texture = ExtResource("lamp")
+[node name="Saved" type="Label" parent="ExtraCheckpoints/ExtraCheckpoint01"]
+visible = false
+offset_left = -55
+offset_top = -63
+offset_right = 75
+offset_bottom = -39
+theme_override_colors/font_color = Color(0.49, 1, 0.67, 1)
+theme_override_colors/font_shadow_color = Color(0.05, 0.08, 0.1, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 16
+text = "SAVED"
+horizontal_alignment = 1
+[node name="ExtraCheckpoint02" type="Area2D" parent="ExtraCheckpoints"]
+position = Vector2(11076.0,415)
+collision_layer = 0
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExtraCheckpoints/ExtraCheckpoint02"]
+shape = SubResource("trigger")
+[node name="Pole" type="ColorRect" parent="ExtraCheckpoints/ExtraCheckpoint02"]
+offset_left = -2
+offset_top = -35
+offset_right = 2
+offset_bottom = 40
+color = Color(0.29, 0.20, 0.16, 1)
+[node name="Flag" type="Sprite2D" parent="ExtraCheckpoints/ExtraCheckpoint02"]
+texture = ExtResource("flag")
+position = Vector2(24, -20)
+[node name="Lamp" type="Sprite2D" parent="ExtraCheckpoints/ExtraCheckpoint02"]
+position = Vector2(-24,5)
+texture = ExtResource("lamp")
+[node name="Saved" type="Label" parent="ExtraCheckpoints/ExtraCheckpoint02"]
+visible = false
+offset_left = -55
+offset_top = -63
+offset_right = 75
+offset_bottom = -39
+theme_override_colors/font_color = Color(0.49, 1, 0.67, 1)
+theme_override_colors/font_shadow_color = Color(0.05, 0.08, 0.1, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 16
+text = "SAVED"
+horizontal_alignment = 1
+[node name="Finish" type="Area2D" parent="."]
+position = Vector2(13122.0,415)
+collision_layer = 0
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Finish"]
+shape = SubResource("trigger")
+[node name="Arch" type="Sprite2D" parent="Finish"]
+position = Vector2(0,-18)
+texture = ExtResource("bab")
+[node name="Hazards" type="Node2D" parent="."]
+[node name="Spikes00" type="Area2D" parent="Hazards"]
+position = Vector2(1527.5,414)
+collision_layer = 0
+[node name="Sprite2D" type="Sprite2D" parent="Hazards/Spikes00"]
+texture = ExtResource("spike")
+scale = Vector2(0.58,1)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hazards/Spikes00"]
+shape = SubResource("spike_shape")
+[node name="Spikes01" type="Area2D" parent="Hazards"]
+position = Vector2(3797.0,444)
+collision_layer = 0
+[node name="Sprite2D" type="Sprite2D" parent="Hazards/Spikes01"]
+texture = ExtResource("spike")
+scale = Vector2(0.58,1)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hazards/Spikes01"]
+shape = SubResource("spike_shape")
+[node name="Spikes02" type="Area2D" parent="Hazards"]
+position = Vector2(6031.0,414)
+collision_layer = 0
+[node name="Sprite2D" type="Sprite2D" parent="Hazards/Spikes02"]
+texture = ExtResource("spike")
+scale = Vector2(0.58,1)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hazards/Spikes02"]
+shape = SubResource("spike_shape")
+[node name="Spikes03" type="Area2D" parent="Hazards"]
+position = Vector2(10608.5,444)
+collision_layer = 0
+[node name="Sprite2D" type="Sprite2D" parent="Hazards/Spikes03"]
+texture = ExtResource("spike")
+scale = Vector2(0.58,1)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hazards/Spikes03"]
+shape = SubResource("spike_shape")
+[node name="AnimalHazards" type="Node2D" parent="."]
+[node name="Donkey00" type="Area2D" parent="AnimalHazards"]
+position = Vector2(1135.5,433)
+collision_layer = 0
+script = ExtResource("animal_script")
+kind = "donkey"
+travel = 12.0
+cycle_seconds = 3.32
+[node name="Sprite2D" type="Sprite2D" parent="AnimalHazards/Donkey00"]
+texture_filter = 1
+position = Vector2(0,3)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimalHazards/Donkey00"]
+shape = SubResource("donkey_shape")
+[node name="Aicha01" type="Area2D" parent="AnimalHazards"]
+position = Vector2(3343.0,434)
+collision_layer = 0
+script = ExtResource("animal_script")
+kind = "aicha"
+travel = 13.0
+cycle_seconds = 2.43
+[node name="Sprite2D" type="Sprite2D" parent="AnimalHazards/Aicha01"]
+texture_filter = 1
+position = Vector2(0,-6)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimalHazards/Aicha01"]
+shape = SubResource("aicha_shape")
+[node name="Donkey02" type="Area2D" parent="AnimalHazards"]
+position = Vector2(7742.5,433)
+collision_layer = 0
+script = ExtResource("animal_script")
+kind = "donkey"
+travel = 12.0
+cycle_seconds = 3.32
+[node name="Sprite2D" type="Sprite2D" parent="AnimalHazards/Donkey02"]
+texture_filter = 1
+position = Vector2(0,3)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimalHazards/Donkey02"]
+shape = SubResource("donkey_shape")
+[node name="Aicha03" type="Area2D" parent="AnimalHazards"]
+position = Vector2(10178.5,434)
+collision_layer = 0
+script = ExtResource("animal_script")
+kind = "aicha"
+travel = 13.0
+cycle_seconds = 2.43
+[node name="Sprite2D" type="Sprite2D" parent="AnimalHazards/Aicha03"]
+texture_filter = 1
+position = Vector2(0,-6)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimalHazards/Aicha03"]
+shape = SubResource("aicha_shape")
+[node name="Donkey04" type="Area2D" parent="AnimalHazards"]
+position = Vector2(12514.0,433)
+collision_layer = 0
+script = ExtResource("animal_script")
+kind = "donkey"
+travel = 12.0
+cycle_seconds = 3.32
+[node name="Sprite2D" type="Sprite2D" parent="AnimalHazards/Donkey04"]
+texture_filter = 1
+position = Vector2(0,3)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimalHazards/Donkey04"]
+shape = SubResource("donkey_shape")
+[node name="Crates" type="Node2D" parent="."]
+[node name="Crate00" type="StaticBody2D" parent="Crates"]
+position = Vector2(706.5,435)
+[node name="Sprite2D" type="Sprite2D" parent="Crates/Crate00"]
+texture = ExtResource("crate")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Crates/Crate00"]
+shape = SubResource("crate_shape")
+[node name="Carpet" type="Sprite2D" parent="Crates/Crate00"]
+position = Vector2(0, -16)
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 8)
+[node name="Crate01" type="StaticBody2D" parent="Crates"]
+position = Vector2(2901.0,405)
+[node name="Sprite2D" type="Sprite2D" parent="Crates/Crate01"]
+texture = ExtResource("crate")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Crates/Crate01"]
+shape = SubResource("crate_shape")
+[node name="Carpet" type="Sprite2D" parent="Crates/Crate01"]
+position = Vector2(0, -16)
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 8)
+[node name="Crate02" type="StaticBody2D" parent="Crates"]
+position = Vector2(5047.0,375)
+[node name="Sprite2D" type="Sprite2D" parent="Crates/Crate02"]
+texture = ExtResource("crate")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Crates/Crate02"]
+shape = SubResource("crate_shape")
+[node name="Carpet" type="Sprite2D" parent="Crates/Crate02"]
+position = Vector2(0, -16)
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 8)
+[node name="Crate03" type="StaticBody2D" parent="Crates"]
+position = Vector2(7307.5,435)
+[node name="Sprite2D" type="Sprite2D" parent="Crates/Crate03"]
+texture = ExtResource("crate")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Crates/Crate03"]
+shape = SubResource("crate_shape")
+[node name="Carpet" type="Sprite2D" parent="Crates/Crate03"]
+position = Vector2(0, -16)
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 8)
+[node name="Crate04" type="StaticBody2D" parent="Crates"]
+position = Vector2(9738.0,435)
+[node name="Sprite2D" type="Sprite2D" parent="Crates/Crate04"]
+texture = ExtResource("crate")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Crates/Crate04"]
+shape = SubResource("crate_shape")
+[node name="Carpet" type="Sprite2D" parent="Crates/Crate04"]
+position = Vector2(0, -16)
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 8)
+[node name="Crate05" type="StaticBody2D" parent="Crates"]
+position = Vector2(12079.0,435)
+[node name="Sprite2D" type="Sprite2D" parent="Crates/Crate05"]
+texture = ExtResource("crate")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Crates/Crate05"]
+shape = SubResource("crate_shape")
+[node name="Carpet" type="Sprite2D" parent="Crates/Crate05"]
+position = Vector2(0, -16)
+texture = ExtResource("tile")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 8)
+[node name="Gifts" type="Node2D" parent="."]
+[node name="Neighbours" type="Node2D" parent="."]
+[node name="Gift0" parent="Gifts" instance=ExtResource("gift")]
+position = Vector2(300,335)
+[node name="Neighbour0" type="Sprite2D" parent="Neighbours"]
+position = Vector2(377,425)
+texture = ExtResource("npc0")
+material = SubResource("villager_material")
+texture_filter = 1
+hframes = 3
+frame = 1
+scale = Vector2(0.098,0.098)
+offset = Vector2(0,-15)
+z_index = -1
+script = ExtResource("wave")
+[node name="Gift1" parent="Gifts" instance=ExtResource("gift")]
+position = Vector2(2340.0,335.0)
+[node name="Neighbour1" type="Sprite2D" parent="Neighbours"]
+position = Vector2(2417.0,425.0)
+texture = ExtResource("npc0")
+material = SubResource("villager_material")
+texture_filter = 1
+hframes = 3
+frame = 2
+scale = Vector2(0.098,0.098)
+offset = Vector2(0,-15)
+z_index = -1
+script = ExtResource("wave")
+[node name="Gift2" parent="Gifts" instance=ExtResource("gift")]
+position = Vector2(5613.0,335.0)
+[node name="Neighbour2" type="Sprite2D" parent="Neighbours"]
+position = Vector2(5690.0,425.0)
+texture = ExtResource("npc0")
+material = SubResource("villager_material")
+texture_filter = 1
+hframes = 3
+frame = 0
+scale = Vector2(0.098,0.098)
+offset = Vector2(0,-15)
+z_index = -1
+script = ExtResource("wave")
+[node name="Gift3" parent="Gifts" instance=ExtResource("gift")]
+position = Vector2(8358.0,335.0)
+[node name="Neighbour3" type="Sprite2D" parent="Neighbours"]
+position = Vector2(8435.0,425.0)
+texture = ExtResource("npc0")
+material = SubResource("villager_material")
+texture_filter = 1
+hframes = 3
+frame = 1
+scale = Vector2(0.098,0.098)
+offset = Vector2(0,-15)
+z_index = -1
+script = ExtResource("wave")
+[node name="Gift4" parent="Gifts" instance=ExtResource("gift")]
+position = Vector2(11191.0,335.0)
+[node name="Neighbour4" type="Sprite2D" parent="Neighbours"]
+position = Vector2(11268.0,425.0)
+texture = ExtResource("npc0")
+material = SubResource("villager_material")
+texture_filter = 1
+hframes = 3
+frame = 2
+scale = Vector2(0.098,0.098)
+offset = Vector2(0,-15)
+z_index = -1
+script = ExtResource("wave")
+[node name="Player" parent="." instance=ExtResource("player")]
+position = Vector2(75,420)
+[node name="HUD" type="CanvasLayer" parent="."]
+[node name="TopBar" type="ColorRect" parent="HUD"]
+anchor_right = 1.0
+offset_bottom = 57.0
+mouse_filter = 2
+color = Color(0.52,0.055,0.105,1)
+[node name="BarTrim" type="ColorRect" parent="HUD"]
+anchor_right = 1.0
+offset_top = 55
+offset_bottom = 57
+mouse_filter = 2
+color = Color(0.88, 0.62, 0.31, 1)
+[node name="Title" type="Label" parent="HUD"]
+offset_left = 20.0
+offset_top = 12.0
+offset_right = 340.0
+offset_bottom = 44.0
+theme_override_colors/font_color = Color(1, 0.95, 0.83, 1)
+theme_override_colors/font_shadow_color = Color(0.12,0.08,0.1,0.95)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 20
+text = "Level"
+horizontal_alignment = 0
+[node name="Money" type="Label" parent="HUD"]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -350
+offset_top = 13
+offset_right = -125
+offset_bottom = 45
+theme_override_colors/font_color = Color(1, 0.95, 0.83, 1)
+theme_override_colors/font_shadow_color = Color(0.12,0.08,0.1,0.95)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 20
+text = "0 DH"
+horizontal_alignment = 2
+[node name="TeaGlasses" type="Control" parent="HUD"]
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -82
+offset_right = 82
+offset_top = 12
+offset_bottom = 42
+mouse_filter = 2
+[node name="Glass1" type="TextureRect" parent="HUD/TeaGlasses"]
+offset_left = 0
+offset_top = 0
+offset_right = 32
+offset_bottom = 30
+texture = ExtResource("tea")
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+[node name="Glass2" type="TextureRect" parent="HUD/TeaGlasses"]
+offset_left = 33
+offset_top = 0
+offset_right = 65
+offset_bottom = 30
+texture = ExtResource("tea")
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+[node name="Glass3" type="TextureRect" parent="HUD/TeaGlasses"]
+offset_left = 66
+offset_top = 0
+offset_right = 98
+offset_bottom = 30
+texture = ExtResource("tea")
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+[node name="Glass4" type="TextureRect" parent="HUD/TeaGlasses"]
+offset_left = 99
+offset_top = 0
+offset_right = 131
+offset_bottom = 30
+texture = ExtResource("tea")
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+[node name="Glass5" type="TextureRect" parent="HUD/TeaGlasses"]
+offset_left = 132
+offset_top = 0
+offset_right = 164
+offset_bottom = 30
+texture = ExtResource("tea")
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+[node name="Menu" type="Button" parent="HUD"]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -110
+offset_top = 9
+offset_right = -18
+offset_bottom = 48
+theme_override_font_sizes/font_size = 20
+text = "Menu"
+[node name="Message" type="Label" parent="HUD"]
+anchor_right = 1.0
+offset_left = 70
+offset_top = 70
+offset_right = -70
+offset_bottom = 110
+theme_override_colors/font_color = Color(1, 0.95, 0.83, 1)
+theme_override_colors/font_shadow_color = Color(0.12,0.08,0.1,0.95)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 22
+text = ""
+horizontal_alignment = 1
+
+[node name="RouteProgress" type="ProgressBar" parent="HUD"]
+anchor_right = 1.0
+offset_top = 55.0
+offset_bottom = 62.0
+mouse_filter = 2
+show_percentage = false
+theme_override_styles/background = SubResource("progress_bg")
+theme_override_styles/fill = SubResource("progress_fill")
+max_value = 1.0
+step = 0.0

@@ -1,0 +1,47 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: Level1 player lands on real collision
+PASS: Level1 right input moves player
+PASS: Level1 jump works
+PASS: Level1 coin increases total
+PASS: Level1 checkpoint activates
+PASS: Level1 fall respawns at checkpoint
+PASS: Level1 fall costs up to 5 DH
+PASS: Level report
+PASS: Level1 transitions to Level2
+PASS: Level2 player lands on real collision
+PASS: Level2 right input moves player
+PASS: Level2 jump works
+PASS: Level2 coin increases total
+PASS: Level2 checkpoint activates
+PASS: Level2 fall respawns at checkpoint
+PASS: Level2 fall costs up to 5 DH
+PASS: Level report
+PASS: Level2 transitions to Level3
+PASS: Level3 player lands on real collision
+PASS: Level3 right input moves player
+PASS: Level3 jump works
+PASS: Level3 coin increases total
+PASS: Level3 checkpoint activates
+PASS: Level3 fall respawns at checkpoint
+PASS: Level3 fall costs up to 5 DH
+PASS: Level report
+PASS: Level3 transitions to Level4
+PASS: Level4 player lands on real collision
+PASS: Level4 right input moves player
+PASS: Level4 jump works
+PASS: Level4 coin increases total
+PASS: Level4 checkpoint activates
+PASS: Level4 fall respawns at checkpoint
+PASS: Level4 fall costs up to 5 DH
+PASS: Level report
+PASS: Level4 transitions to Level5
+PASS: Level5 player lands on real collision
+PASS: Level5 right input moves player
+PASS: Level5 jump works
+PASS: Level5 coin increases total
+PASS: Level5 checkpoint activates
+PASS: Level5 fall respawns at checkpoint
+PASS: Level5 fall costs up to 5 DH
+PASS: Level5 transitions to Victory
+SMOKE TEST COMPLETE: 0 failures

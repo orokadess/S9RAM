@@ -1,0 +1,206 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Level number
+PASS Solid underside
+PASS Side landing Bonus00 -1
+PASS Side landing Bonus00 1
+PASS Solid underside
+PASS Side landing Bonus01 -1
+PASS Side landing Bonus01 1
+PASS Solid underside
+PASS Side landing Bonus02 -1
+PASS Side landing Bonus02 1
+PASS Solid underside
+PASS Side landing Bonus03 -1
+PASS Side landing Bonus03 1
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Elder blessing
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Level number
+PASS Solid underside
+PASS Side landing Bonus00 -1
+PASS Side landing Bonus00 1
+PASS Solid underside
+PASS Side landing Bonus01 -1
+PASS Side landing Bonus01 1
+PASS Solid underside
+PASS Side landing Bonus02 -1
+PASS Side landing Bonus02 1
+PASS Solid underside
+PASS Side landing Bonus03 -1
+PASS Side landing Bonus03 1
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Elder blessing
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Level number
+PASS Solid underside
+PASS Side landing Bonus00 -1
+PASS Side landing Bonus00 1
+PASS Solid underside
+PASS Side landing Bonus01 -1
+PASS Side landing Bonus01 1
+PASS Solid underside
+PASS Side landing Bonus02 -1
+PASS Side landing Bonus02 1
+PASS Solid underside
+PASS Side landing Bonus03 -1
+PASS Side landing Bonus03 1
+PASS Solid underside
+PASS Side landing Bonus04 -1
+PASS Side landing Bonus04 1
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Elder blessing
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Level number
+PASS Solid underside
+PASS Side landing Bonus00 -1
+PASS Side landing Bonus00 1
+PASS Solid underside
+PASS Side landing Bonus01 -1
+PASS Side landing Bonus01 1
+PASS Solid underside
+PASS Side landing Bonus02 -1
+PASS Side landing Bonus02 1
+PASS Solid underside
+PASS Side landing Bonus03 -1
+PASS Side landing Bonus03 1
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Elder blessing
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Elder blessing
+PASS Level number
+PASS Solid underside
+PASS Side landing Bonus00 -1
+PASS Side landing Bonus00 1
+PASS Solid underside
+PASS Side landing Bonus01 -1
+PASS Side landing Bonus01 1
+PASS Solid underside
+PASS Side landing Bonus02 -1
+PASS Side landing Bonus02 1
+PASS Solid underside
+PASS Side landing Bonus03 -1
+PASS Side landing Bonus03 1
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Head bump awards ten
+PASS No duplicate award
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Elder blessing
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Quiet passerby or chatting pair
+PASS Friendly neighbour
+PASS Active character frame
+PASS Elder blessing
+BONUS TEST: 0 failures

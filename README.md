@@ -2,6 +2,11 @@
 
 Original Moroccan side-scrolling platformer, inspired by general classic run-and-jump mechanics. The character, art, coins, scenery, story and levels are S9RAM assets; no levels or assets from another game are copied.
 
+## Lancer
+1. Décompresser le ZIP.
+2. Dans Godot 4, Project Manager > Import, sélectionner S9RAM/project.godot.
+3. Import & Edit, puis F5. Pour un niveau seulement, ouvrir sa scène et F6.
+4. F11 alterne plein écran et fenêtre.
 
 ## Les cinq tapis
 Chaque niveau a une couleur dominante différente (rouge, turquoise, or, violet, bleu). La vitesse est de 150 px/s et la vitesse initiale du saut de 432 px/s. Pour atteindre les tapis suspendus au-dessus du sol, se placer à côté, sauter puis se diriger vers le bord pendant la montée. Le dessous est solide.
@@ -28,7 +33,7 @@ Level 5 — 43 sections principales.
 Au total : 182 sections principales dont 27 ponts mobiles; 21 plateformes bonus; 951 pièces et 11 bourses; 31 patrouilles; 29 caisses. Les routes sont plus longues en distance que dans l'édition précédente, mais le nombre de plateformes étroites a diminué volontairement pour favoriser le rythme course/saut. Aucune durée de partie garantie.
 
 ## Architecture
-- scenes/MainMenu.tscn : écran simple avec l'illustration originale du couple.
+- scenes/MainMenu.tscn — S9RAM cache ses dirhams. Sélection des cinq niveaux, réglages, meilleurs scores et crédits. Après les retrouvailles du niveau 5, ouvrir le score pour voir la scène du thé avec le chat.
 - scenes/levels/Level*.tscn : scènes indépendantes.
 - Platforms : sol et ponts, avec collisions; BonusPlatforms : plateformes solides à aborder par le côté; Coins et SavingsPouches : pièces et bourses.
 - Checkpoint / ExtraCheckpoints : drapeaux et réapparition. Crates : caisses solides. Hazards : pics; AnimalHazards : Aïcha et les ânes.
@@ -68,7 +73,7 @@ Le ciel pilote la pluie dans scripts/level.gd. Elle commence au cours du niveau 
 
 Test automatique après import du projet dans Godot 4.8
 
-    godot --headless --fixed-fps 60 --script res://tests/weather.gd
+	godot --headless --fixed-fps 60 --script res://tests/weather.gd
 
 ## Sous les tentes
 
@@ -90,7 +95,7 @@ Aïcha utilise quatre poses dans une grille 2 × 2. Le réglage de la hauteur de
 
 Test supplémentaire après import dans Godot 4.8
 
-    godot --headless --fixed-fps 60 --script res://tests/grove.gd
+	godot --headless --fixed-fps 60 --script res://tests/grove.gd
 
 ## Atay et étoiles
 
@@ -100,7 +105,7 @@ Chaque niveau terminé donne une étoile. Collecter au moins 60 % des DH disponi
 
 Le décor ajoute des figuiers de Barbarie et des arganiers avec des chèvres. Les tentes plus petites apparaissent sur trois plateformes au maximum par niveau pluvieux. Le volume de la pluie a été réduit de 9 dB.
 
-    godot --headless --fixed-fps 60 --script res://tests/atay.gd
+	godot --headless --fixed-fps 60 --script res://tests/atay.gd
 
 ## Matin et zellige
 

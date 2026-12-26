@@ -1,0 +1,22 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: Level1 sunset clock and artwork
+PASS: Level1 clouds drift independently
+PASS: Level2 sunset clock and artwork
+PASS: Level2 clouds drift independently
+PASS: Level3 sunset clock and artwork
+PASS: Level3 clouds drift independently
+PASS: Level4 sunset clock and artwork
+PASS: Level4 clouds drift independently
+PASS: Level5 sunset clock and artwork
+PASS: Level5 clouds drift independently
+PASS: Wife is separate animated character
+PASS: Separate house prop is at end of last level
+PASS: Arrival triggers greeting before victory
+PASS: Darija greeting
+PASS: Player stops next to wife
+PASS: Controls and savings freeze during greeting
+PASS: Happy reunion stays on screen
+PASS: View score button appears
+PASS: Score only opens after player chooses
+HOMECOMING TEST: 0 failures

@@ -1,0 +1,27 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Olives in level 1
+PASS Four kinds of vegetation
+PASS Shelters in rainy levels
+PASS Four distinct walk frames
+PASS Olives in level 2
+PASS Four kinds of vegetation
+PASS Shelters in rainy levels
+PASS Four distinct walk frames
+PASS Olives in level 3
+PASS Four kinds of vegetation
+PASS Shelters in rainy levels
+PASS Four distinct walk frames
+PASS Olives in level 4
+PASS Four kinds of vegetation
+PASS Shelters in rainy levels
+PASS Solid tent even in light rain
+PASS Lower roof
+PASS Four distinct walk frames
+PASS Olives in level 5
+PASS Four kinds of vegetation
+PASS Shelters in rainy levels
+PASS Solid tent even in light rain
+PASS Lower roof
+PASS Four distinct walk frames
+GROVE TEST: 0 failures

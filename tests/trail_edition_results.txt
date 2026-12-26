@@ -1,0 +1,78 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: Simple title menu includes original couple art
+PASS: Start adventure opens Souk
+PASS: Level1 broad runable ground
+PASS: Level1 sustained run on ground
+PASS: Level1 Crate00 blocks walking
+PASS: Level1 Crate00 jump clears obstacle
+PASS: Level1 Crate01 blocks walking
+PASS: Level1 Crate01 jump clears obstacle
+PASS: Level1 Crate02 blocks walking
+PASS: Level1 Crate02 jump clears obstacle
+PASS: Level1 Crate03 blocks walking
+PASS: Level1 Crate03 jump clears obstacle
+PASS: Level1 Crate04 blocks walking
+PASS: Level1 Crate04 jump clears obstacle
+PASS: Level1 savings pouch adds ten dirhams
+PASS: Level2 broad runable ground
+PASS: Level2 sustained run on ground
+PASS: Level2 Crate00 blocks walking
+PASS: Level2 Crate00 jump clears obstacle
+PASS: Level2 Crate01 blocks walking
+PASS: Level2 Crate01 jump clears obstacle
+PASS: Level2 Crate02 blocks walking
+PASS: Level2 Crate02 jump clears obstacle
+PASS: Level2 Crate03 blocks walking
+PASS: Level2 Crate03 jump clears obstacle
+PASS: Level2 Crate04 blocks walking
+PASS: Level2 Crate04 jump clears obstacle
+PASS: Level2 Crate05 blocks walking
+PASS: Level2 Crate05 jump clears obstacle
+PASS: Level2 savings pouch adds ten dirhams
+PASS: Level3 broad runable ground
+PASS: Level3 sustained run on ground
+PASS: Level3 Crate00 blocks walking
+PASS: Level3 Crate00 jump clears obstacle
+PASS: Level3 Crate01 blocks walking
+PASS: Level3 Crate01 jump clears obstacle
+PASS: Level3 Crate02 blocks walking
+PASS: Level3 Crate02 jump clears obstacle
+PASS: Level3 Crate03 blocks walking
+PASS: Level3 Crate03 jump clears obstacle
+PASS: Level3 Crate04 blocks walking
+PASS: Level3 Crate04 jump clears obstacle
+PASS: Level3 Crate05 blocks walking
+PASS: Level3 Crate05 jump clears obstacle
+PASS: Level3 savings pouch adds ten dirhams
+PASS: Level4 broad runable ground
+PASS: Level4 sustained run on ground
+PASS: Level4 Crate00 blocks walking
+PASS: Level4 Crate00 jump clears obstacle
+PASS: Level4 Crate01 blocks walking
+PASS: Level4 Crate01 jump clears obstacle
+PASS: Level4 Crate02 blocks walking
+PASS: Level4 Crate02 jump clears obstacle
+PASS: Level4 Crate03 blocks walking
+PASS: Level4 Crate03 jump clears obstacle
+PASS: Level4 Crate04 blocks walking
+PASS: Level4 Crate04 jump clears obstacle
+PASS: Level4 Crate05 blocks walking
+PASS: Level4 Crate05 jump clears obstacle
+PASS: Level4 savings pouch adds ten dirhams
+PASS: Level5 broad runable ground
+PASS: Level5 sustained run on ground
+PASS: Level5 Crate00 blocks walking
+PASS: Level5 Crate00 jump clears obstacle
+PASS: Level5 Crate01 blocks walking
+PASS: Level5 Crate01 jump clears obstacle
+PASS: Level5 Crate02 blocks walking
+PASS: Level5 Crate02 jump clears obstacle
+PASS: Level5 Crate03 blocks walking
+PASS: Level5 Crate03 jump clears obstacle
+PASS: Level5 Crate04 blocks walking
+PASS: Level5 Crate04 jump clears obstacle
+PASS: Level5 Crate05 blocks walking
+PASS: Level5 Crate05 jump clears obstacle
+PASS: Level5 savings pouch adds ten dirhams
+TRAIL TEST: 0 failures

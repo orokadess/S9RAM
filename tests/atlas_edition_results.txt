@@ -1,0 +1,116 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: Level1 extended route
+PASS: Level1 separate mountain layers
+PASS: Level1 extra checkpoint works
+PASS: Level1 progress strip works without countdown
+PASS: Level1 Donkey00 patrols
+PASS: Level1 Donkey00 collision costs life
+PASS: Level1 Donkey00 can be jumped
+PASS: Level1 Aicha01 patrols
+PASS: Level1 Aicha01 collision costs life
+PASS: Level1 Aicha01 can be jumped
+PASS: Level1 Donkey02 patrols
+PASS: Level1 Donkey02 collision costs life
+PASS: Level1 Donkey02 can be jumped
+PASS: Level1 Aicha03 patrols
+PASS: Level1 Aicha03 collision costs life
+PASS: Level1 Aicha03 can be jumped
+PASS: Level2 extended route
+PASS: Level2 separate mountain layers
+PASS: Level2 extra checkpoint works
+PASS: Level2 progress strip works without countdown
+PASS: Level2 Donkey00 patrols
+PASS: Level2 Donkey00 collision costs life
+PASS: Level2 Donkey00 can be jumped
+PASS: Level2 Aicha01 patrols
+PASS: Level2 Aicha01 collision costs life
+PASS: Level2 Aicha01 can be jumped
+PASS: Level2 Donkey02 patrols
+PASS: Level2 Donkey02 collision costs life
+PASS: Level2 Donkey02 can be jumped
+PASS: Level2 Aicha03 patrols
+PASS: Level2 Aicha03 collision costs life
+PASS: Level2 Aicha03 can be jumped
+PASS: Level2 Donkey04 patrols
+PASS: Level2 Donkey04 collision costs life
+PASS: Level2 Donkey04 can be jumped
+PASS: Level3 extended route
+PASS: Level3 separate mountain layers
+PASS: Level3 extra checkpoint works
+PASS: Level3 progress strip works without countdown
+PASS: Level3 Donkey00 patrols
+PASS: Level3 Donkey00 collision costs life
+PASS: Level3 Donkey00 can be jumped
+PASS: Level3 Aicha01 patrols
+PASS: Level3 Aicha01 collision costs life
+PASS: Level3 Aicha01 can be jumped
+PASS: Level3 Donkey02 patrols
+PASS: Level3 Donkey02 collision costs life
+PASS: Level3 Donkey02 can be jumped
+PASS: Level3 Aicha03 patrols
+PASS: Level3 Aicha03 collision costs life
+PASS: Level3 Aicha03 can be jumped
+PASS: Level3 Donkey04 patrols
+PASS: Level3 Donkey04 collision costs life
+PASS: Level3 Donkey04 can be jumped
+PASS: Level4 extended route
+PASS: Level4 separate mountain layers
+PASS: Level4 extra checkpoint works
+PASS: Level4 progress strip works without countdown
+PASS: Level4 Donkey00 patrols
+PASS: Level4 Donkey00 collision costs life
+PASS: Level4 Donkey00 can be jumped
+PASS: Level4 Aicha01 patrols
+PASS: Level4 Aicha01 collision costs life
+PASS: Level4 Aicha01 can be jumped
+PASS: Level4 Donkey02 patrols
+PASS: Level4 Donkey02 collision costs life
+PASS: Level4 Donkey02 can be jumped
+PASS: Level4 Aicha03 patrols
+PASS: Level4 Aicha03 collision costs life
+PASS: Level4 Aicha03 can be jumped
+PASS: Level4 Donkey04 patrols
+PASS: Level4 Donkey04 collision costs life
+PASS: Level4 Donkey04 can be jumped
+PASS: Level4 Aicha05 patrols
+PASS: Level4 Aicha05 collision costs life
+PASS: Level4 Aicha05 can be jumped
+PASS: Level4 Donkey06 patrols
+PASS: Level4 Donkey06 collision costs life
+PASS: Level4 Donkey06 can be jumped
+PASS: Level4 Aicha07 patrols
+PASS: Level4 Aicha07 collision costs life
+PASS: Level4 Aicha07 can be jumped
+PASS: Level5 extended route
+PASS: Level5 separate mountain layers
+PASS: Level5 extra checkpoint works
+PASS: Level5 progress strip works without countdown
+PASS: Level5 Donkey00 patrols
+PASS: Level5 Donkey00 collision costs life
+PASS: Level5 Donkey00 can be jumped
+PASS: Level5 Aicha01 patrols
+PASS: Level5 Aicha01 collision costs life
+PASS: Level5 Aicha01 can be jumped
+PASS: Level5 Donkey02 patrols
+PASS: Level5 Donkey02 collision costs life
+PASS: Level5 Donkey02 can be jumped
+PASS: Level5 Aicha03 patrols
+PASS: Level5 Aicha03 collision costs life
+PASS: Level5 Aicha03 can be jumped
+PASS: Level5 Donkey04 patrols
+PASS: Level5 Donkey04 collision costs life
+PASS: Level5 Donkey04 can be jumped
+PASS: Level5 Aicha05 patrols
+PASS: Level5 Aicha05 collision costs life
+PASS: Level5 Aicha05 can be jumped
+PASS: Level5 Donkey06 patrols
+PASS: Level5 Donkey06 collision costs life
+PASS: Level5 Donkey06 can be jumped
+PASS: Level5 Aicha07 patrols
+PASS: Level5 Aicha07 collision costs life
+PASS: Level5 Aicha07 can be jumped
+PASS: Level5 Donkey08 patrols
+PASS: Level5 Donkey08 collision costs life
+PASS: Level5 Donkey08 can be jumped
+ATLAS TEST: 0 failures

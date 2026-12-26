@@ -160,3 +160,4 @@ limit_top = 0
 limit_bottom = 540
 position_smoothing_enabled = true
 position_smoothing_speed = 7.0
+

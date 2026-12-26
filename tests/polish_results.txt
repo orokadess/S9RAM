@@ -1,0 +1,40 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: Level1 HUD fills viewport width
+PASS: Level1 player sprite is enlarged
+PASS: Level1 high-resolution backdrop does not need upscaling
+PASS: Level1 Spikes00 can be jumped over
+PASS: Level1 Spikes01 can be jumped over
+PASS: Level1 Spikes02 can be jumped over
+PASS: Level1 Spikes03 can be jumped over
+PASS: Level2 HUD fills viewport width
+PASS: Level2 player sprite is enlarged
+PASS: Level2 high-resolution backdrop does not need upscaling
+PASS: Level2 Spikes00 can be jumped over
+PASS: Level2 Spikes01 can be jumped over
+PASS: Level2 Spikes02 can be jumped over
+PASS: Level2 Spikes03 can be jumped over
+PASS: Level3 HUD fills viewport width
+PASS: Level3 player sprite is enlarged
+PASS: Level3 high-resolution backdrop does not need upscaling
+PASS: Level3 Spikes00 can be jumped over
+PASS: Level3 Spikes01 can be jumped over
+PASS: Level3 Spikes02 can be jumped over
+PASS: Level3 Spikes03 can be jumped over
+PASS: Level3 Spikes04 can be jumped over
+PASS: Level4 HUD fills viewport width
+PASS: Level4 player sprite is enlarged
+PASS: Level4 high-resolution backdrop does not need upscaling
+PASS: Level4 Spikes00 can be jumped over
+PASS: Level4 Spikes01 can be jumped over
+PASS: Level4 Spikes02 can be jumped over
+PASS: Level4 Spikes03 can be jumped over
+PASS: Level5 HUD fills viewport width
+PASS: Level5 player sprite is enlarged
+PASS: Level5 high-resolution backdrop does not need upscaling
+PASS: Level5 Spikes00 can be jumped over
+PASS: Level5 Spikes01 can be jumped over
+PASS: Level5 Spikes02 can be jumped over
+PASS: Level5 Spikes03 can be jumped over
+PASS: Level5 Spikes04 can be jumped over
+POLISH TEST: 0 failures

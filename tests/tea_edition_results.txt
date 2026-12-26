@@ -1,0 +1,11 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: Starts with neutral idle
+PASS: Idle switches to drinking tea
+PASS: Tea idle loops back to standing
+PASS: Walking interrupts idle
+PASS: Jump interrupts idle
+PASS: Jump only uses the clean airborne frame
+PASS: Full life uses tea glass
+PASS: Red HUD
+TEA EDITION TEST: 0 failures

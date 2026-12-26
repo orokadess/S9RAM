@@ -1,0 +1,38 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: Level1 journey clock
+PASS: Level1 all 3 platform types
+PASS: Level1 horizontal ledge moves on x only
+PASS: Level1 vertical ledge moves on y only
+PASS: Level1 player rides horizontal platform
+PASS: Level1 player rides vertical platform
+PASS: Level1 Aicha and donkey
+PASS: Level2 journey clock
+PASS: Level2 all 3 platform types
+PASS: Level2 horizontal ledge moves on x only
+PASS: Level2 vertical ledge moves on y only
+PASS: Level2 player rides horizontal platform
+PASS: Level2 player rides vertical platform
+PASS: Level2 Aicha and donkey
+PASS: Level3 journey clock
+PASS: Level3 all 3 platform types
+PASS: Level3 horizontal ledge moves on x only
+PASS: Level3 vertical ledge moves on y only
+PASS: Level3 player rides horizontal platform
+PASS: Level3 player rides vertical platform
+PASS: Level3 Aicha and donkey
+PASS: Level4 journey clock
+PASS: Level4 all 3 platform types
+PASS: Level4 horizontal ledge moves on x only
+PASS: Level4 vertical ledge moves on y only
+PASS: Level4 player rides horizontal platform
+PASS: Level4 player rides vertical platform
+PASS: Level4 Aicha and donkey
+PASS: Level5 journey clock
+PASS: Level5 all 3 platform types
+PASS: Level5 horizontal ledge moves on x only
+PASS: Level5 vertical ledge moves on y only
+PASS: Level5 player rides horizontal platform
+PASS: Level5 player rides vertical platform
+PASS: Level5 Aicha and donkey
+SUNSET TEST: 0 failures

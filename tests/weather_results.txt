@@ -1,0 +1,45 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Original menu track
+PASS Looping audio
+PASS Track matches level
+PASS Overlap during crossfade
+PASS Previous track faded out
+PASS Distinct theme
+PASS Correct theme starts level 1
+PASS Morning breeze
+PASS Dry sunset
+PASS Track matches level
+PASS Overlap during crossfade
+PASS Previous track faded out
+PASS Distinct theme
+PASS Correct theme starts level 2
+PASS Morning breeze
+PASS Dry sunset
+PASS Track matches level
+PASS Overlap during crossfade
+PASS Previous track faded out
+PASS Distinct theme
+PASS Correct theme starts level 3
+PASS Dry sunset
+PASS Track matches level
+PASS Overlap during crossfade
+PASS Previous track faded out
+PASS Distinct theme
+PASS Correct theme starts level 4
+PASS No daytime wind at night
+PASS Rain fades in
+PASS Track matches level
+PASS Overlap during crossfade
+PASS Previous track faded out
+PASS Distinct theme
+PASS Correct theme starts level 5
+PASS No daytime wind at night
+PASS Night rain
+PASS Calm track replaces day music
+PASS Starting tent softens rain
+PASS Rain above canopy
+PASS Mute
+PASS Restore
+PASS Menu dry
+WEATHER TEST: 0 failures

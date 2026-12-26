@@ -1,0 +1,12 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: Five tea glasses on level entry
+PASS: Background pans with camera
+PASS: Spike costs one tea glass
+PASS: Lost tea glass appears empty
+PASS: Moroccan flag checkpoint refills tea glasses
+PASS: Checkpoint saved indicator appears
+PASS: Zero tea glasses shows Game Over
+PASS: Retry opens same level
+PASS: Retry restores tea glasses and level-entry money
+LIFE/PARALLAX TEST: 0 failures
